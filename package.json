@@ -1,0 +1,24 @@
+{
+  "name": "skrivestafett",
+  "version": "2.0.0",
+  "description": "Skrivestafett for klasserommet. Kjører på Vercel med Neon Postgres, og lokalt med innebygd Postgres.",
+  "private": true,
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node dev-server.js",
+    "dev": "node dev-server.js",
+    "migrate": "node scripts/migrate.js",
+    "loadtest": "node scripts/loadtest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.0.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  },
+  "license": "MIT"
+}
